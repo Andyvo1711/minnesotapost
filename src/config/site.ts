@@ -1,0 +1,33 @@
+export const siteConfig = {
+  name: "Minnesota Post",
+  tagline: "Stories from the North Star State",
+  supportingLine:
+    "Independent reporting on Minnesota communities, leadership, business, health, education, and everyday life.",
+  description:
+    "Independent coverage of education, healthcare, business, community life, the outdoors, finance, and wellness across Minnesota.",
+  url: "https://www.minnesotapost.example",
+  locale: "en-US",
+  regions: [
+    "Minneapolis",
+    "Saint Paul",
+    "Rochester",
+    "Duluth",
+    "Bloomington",
+    "Brooklyn Park",
+    "Plymouth",
+    "Maple Grove",
+    "Woodbury",
+    "St. Cloud",
+    "Mankato",
+    "Moorhead",
+    "Eagan",
+    "Eden Prairie",
+    "Minnetonka",
+    "Stillwater",
+    "Brainerd",
+    "Bemidji",
+    "Winona",
+    "Greater Minnesota",
+    "Northern Minnesota",
+  ],
+} as const;

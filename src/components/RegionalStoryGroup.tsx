@@ -1,0 +1,49 @@
+import Link from "next/link";
+import { groupArticlesByRegion, type Region } from "@/lib/regions";
+import type { ArticleMeta } from "@/types/article";
+
+const REGION_ORDER: Region[] = ["Twin Cities", "Greater Minnesota", "Northern Minnesota"];
+
+export function RegionalStoryGroup({ articles }: { articles: ArticleMeta[] }) {
+  const groups = groupArticlesByRegion(articles);
+  const hasAny = REGION_ORDER.some((region) => groups[region].length > 0);
+  if (!hasAny) return null;
+
+  return (
+    <section aria-labelledby="community-regions-heading" className="mx-auto max-w-6xl px-6 py-14">
+      <h2
+        id="community-regions-heading"
+        className="mb-8 font-headline text-2xl text-charcoal md:text-3xl"
+      >
+        Community Across Minnesota
+      </h2>
+
+      <div className="grid gap-10 md:grid-cols-3">
+        {REGION_ORDER.map((region) => {
+          const regionArticles = groups[region].slice(0, 4);
+          if (regionArticles.length === 0) return null;
+
+          return (
+            <div key={region}>
+              <h3 className="text-xs font-semibold uppercase tracking-wider text-pine">
+                {region}
+              </h3>
+              <ul className="mt-4 flex flex-col gap-3">
+                {regionArticles.map((article) => (
+                  <li key={article.slug} className="border-t border-ice-gray pt-3 first:border-t-0 first:pt-0">
+                    <Link
+                      href={`/article/${article.slug}`}
+                      className="font-headline text-base leading-snug text-charcoal hover:text-deep-lake"
+                    >
+                      {article.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
