@@ -5,7 +5,7 @@ export const siteConfig = {
     "Independent reporting on Minnesota communities, leadership, business, health, education, and everyday life.",
   description:
     "Independent coverage of education, healthcare, business, community life, the outdoors, finance, and wellness across Minnesota.",
-  url: "https://www.minnesotapost.example",
+  url: "https://www.minnesotapost.cloud",
   locale: "en-US",
   regions: [
     "Minneapolis",
