@@ -123,10 +123,16 @@ function main() {
 
     if (typeof data.coverImage === "string") {
       let hostname = "";
-      try {
-        hostname = new URL(data.coverImage).hostname;
-      } catch {
-        fail(filePath, `coverImage is not a valid URL: "${data.coverImage}"`);
+      if (data.coverImage.startsWith("/images/")) {
+        if (!fs.existsSync(path.join(process.cwd(), "public", data.coverImage))) {
+          fail(filePath, `local coverImage not found in public folder: "${data.coverImage}"`);
+        }
+      } else {
+        try {
+          hostname = new URL(data.coverImage).hostname;
+        } catch {
+          fail(filePath, `coverImage is not a valid URL: "${data.coverImage}"`);
+        }
       }
 
       if (hostname && !ALLOWED_IMAGE_HOSTS.includes(hostname)) {
