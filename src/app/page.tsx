@@ -25,7 +25,7 @@ export default function HomePage() {
 
   const remaining = all.filter((article) => article.slug !== lead?.slug);
   const editorialRow = remaining.slice(0, 3);
-  const briefing = remaining.slice(3, 8);
+  const briefing = remaining.slice(3, 9);
 
   const education = getArticlesByCategory("education");
   const healthcare = getArticlesByCategory("healthcare");

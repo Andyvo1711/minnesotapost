@@ -9,6 +9,17 @@ export function RegionalStoryGroup({ articles }: { articles: ArticleMeta[] }) {
   const hasAny = REGION_ORDER.some((region) => groups[region].length > 0);
   if (!hasAny) return null;
 
+  const PER_COLUMN = 4;
+  const shown = new Set(
+    REGION_ORDER.flatMap((region) => groups[region].slice(0, PER_COLUMN).map((a) => a.slug)),
+  );
+  const spare = articles.filter((a) => !shown.has(a.slug));
+  const columns = REGION_ORDER.map((region) => {
+    const items = groups[region].slice(0, PER_COLUMN);
+    while (items.length < PER_COLUMN && spare.length > 0) items.push(spare.shift()!);
+    return { region, items };
+  });
+
   return (
     <section aria-labelledby="community-regions-heading" className="mx-auto max-w-6xl px-6 py-14">
       <h2
@@ -19,8 +30,7 @@ export function RegionalStoryGroup({ articles }: { articles: ArticleMeta[] }) {
       </h2>
 
       <div className="grid gap-10 md:grid-cols-3">
-        {REGION_ORDER.map((region) => {
-          const regionArticles = groups[region].slice(0, 4);
+        {columns.map(({ region, items: regionArticles }) => {
           if (regionArticles.length === 0) return null;
 
           return (

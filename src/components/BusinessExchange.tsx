@@ -17,23 +17,23 @@ export function BusinessExchange({ articles }: { articles: ArticleMeta[] }) {
         Minnesota Business Exchange
       </h2>
 
-      <div className="grid gap-10 md:grid-cols-[220px_1fr]">
+      <div className="grid gap-10 md:grid-cols-2 md:gap-x-12">
         <article>
           <Link href={`/article/${featured.slug}`} className="block">
-            <div className="relative aspect-[3/4] w-full max-w-[220px] overflow-hidden">
+            <div className="relative aspect-[3/2] w-full overflow-hidden">
               <Image
                 src={featured.coverImage}
                 style={{ objectPosition: featured.coverPosition }}
                 alt={featured.title}
                 fill
-                sizes="220px"
+                sizes="(min-width: 1024px) 552px, (min-width: 768px) 50vw, 100vw"
                 className="object-cover"
               />
             </div>
           </Link>
           <div className="mt-3">
             <CategoryLabel category={featured.category} />
-            <h3 className="mt-1.5 font-headline text-lg leading-snug text-charcoal">
+            <h3 className="mt-1.5 font-headline text-2xl leading-snug text-charcoal">
               <Link href={`/article/${featured.slug}`} className="hover:text-deep-lake">
                 {featured.title}
               </Link>
