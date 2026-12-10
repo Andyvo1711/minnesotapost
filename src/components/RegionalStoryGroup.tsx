@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { groupArticlesByRegion, type Region } from "@/lib/regions";
 import type { ArticleMeta } from "@/types/article";
@@ -38,18 +39,44 @@ export function RegionalStoryGroup({ articles }: { articles: ArticleMeta[] }) {
               <h3 className="text-xs font-semibold uppercase tracking-wider text-pine">
                 {region}
               </h3>
-              <ul className="mt-4 flex flex-col gap-3">
-                {regionArticles.map((article) => (
-                  <li key={article.slug} className="border-t border-ice-gray pt-3 first:border-t-0 first:pt-0">
-                    <Link
-                      href={`/article/${article.slug}`}
-                      className="font-headline text-base leading-snug text-charcoal hover:text-deep-lake"
-                    >
-                      {article.title}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              {(() => {
+                const [lead, ...rest] = regionArticles;
+                return (
+                  <>
+                    <article className="mt-4">
+                      <Link href={`/article/${lead.slug}`} className="block">
+                        <div className="relative aspect-[3/2] w-full overflow-hidden">
+                          <Image
+                            src={lead.coverImage}
+                            style={{ objectPosition: lead.coverPosition }}
+                            alt={lead.title}
+                            fill
+                            sizes="(min-width: 1024px) 368px, (min-width: 768px) 33vw, 100vw"
+                            className="object-cover"
+                          />
+                        </div>
+                      </Link>
+                      <h4 className="mt-3 font-headline text-lg leading-snug text-charcoal">
+                        <Link href={`/article/${lead.slug}`} className="hover:text-deep-lake">
+                          {lead.title}
+                        </Link>
+                      </h4>
+                    </article>
+                    <ul className="mt-4 flex flex-col gap-3">
+                      {rest.map((article) => (
+                        <li key={article.slug} className="border-t border-ice-gray pt-3">
+                          <Link
+                            href={`/article/${article.slug}`}
+                            className="font-headline text-base leading-snug text-charcoal hover:text-deep-lake"
+                          >
+                            {article.title}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                );
+              })()}
             </div>
           );
         })}
