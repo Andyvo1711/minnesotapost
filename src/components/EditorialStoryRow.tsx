@@ -15,6 +15,7 @@ export function EditorialStoryRow({ articles }: { articles: ArticleMeta[] }) {
             <div className="relative aspect-[4/3] w-full overflow-hidden">
               <Image
                 src={primary.coverImage}
+                style={{ objectPosition: primary.coverPosition }}
                 alt={primary.title}
                 fill
                 sizes="(min-width: 768px) 33vw, 100vw"
@@ -38,6 +39,7 @@ export function EditorialStoryRow({ articles }: { articles: ArticleMeta[] }) {
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
                   src={secondary.coverImage}
+                  style={{ objectPosition: secondary.coverPosition }}
                   alt={secondary.title}
                   fill
                   sizes="(min-width: 768px) 28vw, 100vw"

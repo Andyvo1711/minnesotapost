@@ -17,6 +17,7 @@ export function SearchResultRow({
           <div className="relative aspect-[16/9] md:aspect-[21/9] w-full overflow-hidden">
             <Image
               src={article.coverImage}
+              style={{ objectPosition: article.coverPosition }}
               alt={article.title}
               fill
               sizes="(min-width: 768px) 66vw, 100vw"
@@ -45,6 +46,7 @@ export function SearchResultRow({
       >
         <Image
           src={article.coverImage}
+          style={{ objectPosition: article.coverPosition }}
           alt={article.title}
           fill
           sizes="112px"

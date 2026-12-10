@@ -5,6 +5,7 @@ excerpt: "A new care coordination program aims to help older patients manage mul
 category: "healthcare"
 date: "2025-12-09"
 coverImage: "https://images.pexels.com/photos/5452293/pexels-photo-5452293.jpeg"
+coverPosition: "50% 8%"
 featured: false
 imageCredit: "Photo: Pexels/Kampus Production"
 ---

@@ -23,6 +23,8 @@ export interface ArticleFrontmatter {
   category: CategorySlug;
   date: string;
   coverImage: string;
+  /** Optional CSS object-position for the cover crop, e.g. "50% 10%" to keep a portrait subject's head in frame. */
+  coverPosition?: string;
   featured: boolean;
   imageCredit: string;
 }

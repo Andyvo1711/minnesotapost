@@ -5,6 +5,7 @@ excerpt: "Mobile clinics and community partnerships aim to improve childhood vac
 category: "healthcare"
 date: "2026-02-21"
 coverImage: "https://images.pexels.com/photos/8460157/pexels-photo-8460157.jpeg"
+coverPosition: "50% 8%"
 featured: false
 imageCredit: "Photo: Pexels/MART PRODUCTION"
 ---

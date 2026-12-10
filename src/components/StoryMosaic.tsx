@@ -18,6 +18,7 @@ function MosaicCard({
         <div className={`relative w-full overflow-hidden ${aspect}`}>
           <Image
             src={article.coverImage}
+            style={{ objectPosition: article.coverPosition }}
             alt={article.title}
             fill
             sizes="(min-width: 768px) 50vw, 100vw"

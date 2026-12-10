@@ -23,6 +23,7 @@ export function BusinessExchange({ articles }: { articles: ArticleMeta[] }) {
             <div className="relative aspect-[3/4] w-full max-w-[220px] overflow-hidden">
               <Image
                 src={featured.coverImage}
+                style={{ objectPosition: featured.coverPosition }}
                 alt={featured.title}
                 fill
                 sizes="220px"

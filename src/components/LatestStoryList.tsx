@@ -15,6 +15,7 @@ export function LatestStoryList({ articles }: { articles: ArticleMeta[] }) {
             >
               <Image
                 src={article.coverImage}
+                style={{ objectPosition: article.coverPosition }}
                 alt={article.title}
                 fill
                 sizes="112px"

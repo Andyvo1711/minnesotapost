@@ -5,6 +5,7 @@ excerpt: "A new research partnership connects university faculty with area farme
 category: "education"
 date: "2025-10-29"
 coverImage: "https://images.pexels.com/photos/5905902/pexels-photo-5905902.jpeg"
+coverPosition: "50% 10%"
 featured: false
 imageCredit: "Photo: Pexels/Zaeem Nawaz"
 ---

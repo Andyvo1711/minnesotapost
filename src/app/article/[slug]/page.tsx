@@ -58,6 +58,7 @@ export default async function ArticlePage({
       <div className="relative mt-8 aspect-[16/10] w-full max-w-[1200px] overflow-hidden">
         <Image
           src={article.coverImage}
+          style={{ objectPosition: article.coverPosition }}
           alt={article.title}
           fill
           priority

@@ -14,6 +14,7 @@ export function OutdoorsFeature({ articles }: { articles: ArticleMeta[] }) {
         <div className="relative aspect-[16/9] md:aspect-[21/9] w-full overflow-hidden">
           <Image
             src={lead.coverImage}
+            style={{ objectPosition: lead.coverPosition }}
             alt={lead.title}
             fill
             sizes="(min-width: 1200px) 1152px, 100vw"

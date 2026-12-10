@@ -21,6 +21,7 @@ export function EducationBand({ articles }: { articles: ArticleMeta[] }) {
         <div className="mt-6 relative aspect-[21/8] w-full overflow-hidden">
           <Image
             src={lead.coverImage}
+            style={{ objectPosition: lead.coverPosition }}
             alt={lead.title}
             fill
             sizes="(min-width: 1200px) 1152px, 100vw"

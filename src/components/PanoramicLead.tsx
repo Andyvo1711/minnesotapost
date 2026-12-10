@@ -9,6 +9,7 @@ export function PanoramicLead({ article }: { article: ArticleMeta }) {
       <div className="relative aspect-[16/9] md:aspect-[21/9] w-full overflow-hidden">
         <Image
           src={article.coverImage}
+          style={{ objectPosition: article.coverPosition }}
           alt={article.title}
           fill
           priority

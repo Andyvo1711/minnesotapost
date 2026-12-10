@@ -5,6 +5,7 @@ excerpt: "A community resource center in Moorhead has broadened language and job
 category: "community"
 date: "2026-01-29"
 coverImage: "https://images.pexels.com/photos/3184433/pexels-photo-3184433.jpeg"
+coverPosition: "50% 30%"
 featured: false
 imageCredit: "Photo: Pexels/Yan Krukky"
 ---

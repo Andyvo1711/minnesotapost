@@ -21,6 +21,7 @@ export function RelatedStories({ articles }: { articles: ArticleMeta[] }) {
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
                   src={article.coverImage}
+                  style={{ objectPosition: article.coverPosition }}
                   alt={article.title}
                   fill
                   sizes="(min-width: 768px) 25vw, 100vw"

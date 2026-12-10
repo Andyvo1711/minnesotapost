@@ -17,6 +17,7 @@ export function AlternatingStoryRow({
           <div className="relative aspect-[3/2] w-full overflow-hidden">
             <Image
               src={article.coverImage}
+              style={{ objectPosition: article.coverPosition }}
               alt={article.title}
               fill
               sizes="(min-width: 768px) 50vw, 100vw"

@@ -78,6 +78,7 @@ function parseArticleFile(
       category: data.category as CategorySlug,
       date: data.date,
       coverImage: data.coverImage,
+      coverPosition: isNonEmptyString(data.coverPosition) ? data.coverPosition : undefined,
       featured: data.featured,
       imageCredit: data.imageCredit,
     };

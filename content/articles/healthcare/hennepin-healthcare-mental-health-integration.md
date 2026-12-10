@@ -5,6 +5,7 @@ excerpt: "Primary care clinics are adding on-site mental health staff to catch c
 category: "healthcare"
 date: "2026-02-04"
 coverImage: "https://images.pexels.com/photos/3279197/pexels-photo-3279197.jpeg"
+coverPosition: "50% 20%"
 featured: false
 imageCredit: "Photo: Pexels/Anna Shvets"
 ---
