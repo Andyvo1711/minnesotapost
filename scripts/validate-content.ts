@@ -28,7 +28,7 @@ const REQUIRED_FIELDS = [
 const FORBIDDEN_FIELDS = ["description", "author"];
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
-const ALLOWED_IMAGE_HOSTS = ["images.unsplash.com", "images.pexels.com"];
+const ALLOWED_IMAGE_HOSTS = ["images.unsplash.com", "images.pexels.com", "upload.wikimedia.org"];
 const SUBHEADING_PATTERN = /^#{2,3}\s+.+$/gm;
 
 let errorCount = 0;
@@ -136,7 +136,7 @@ function main() {
       }
 
       if (hostname && !ALLOWED_IMAGE_HOSTS.includes(hostname)) {
-        fail(filePath, `coverImage host "${hostname}" is not Unsplash or Pexels`);
+        fail(filePath, `coverImage host "${hostname}" is not Unsplash, Pexels or Wikimedia Commons`);
       }
 
       if (seenImages.has(data.coverImage)) {
