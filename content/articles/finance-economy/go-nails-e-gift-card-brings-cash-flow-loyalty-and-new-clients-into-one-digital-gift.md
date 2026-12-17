@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-brings-cash-flow-loyalty-and-new-clients-into-one-di
 excerpt: "One digital gift card can serve three salon goals at once: earlier cash, returning customers and introductions to new ones."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---

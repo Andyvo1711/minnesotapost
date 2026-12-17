@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-brings-beauty-freedom-and-joy-in-one-gift"
 excerpt: "Beauty, self-care and the freedom to choose come together when a simple present is what you need."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---
